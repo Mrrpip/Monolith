@@ -28541,3 +28541,12 @@ Entries:
   id: 3041
   time: '2026-12-26T12:33:28.0000000+00:00'
   url: https://github.com/Monolith-Station/Monolith/pull/5313
+- author: kasature90
+  changes:
+    - type: Fix
+      message: >-
+        Deshittified hardpoint code, so SRDing for example should actually link
+        it now.
+  id: 3042
+  time: '2026-12-26T13:47:09.0000000+00:00'
+  url: https://github.com/Monolith-Station/Monolith/pull/5315
